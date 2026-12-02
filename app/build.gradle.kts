@@ -9,14 +9,14 @@ plugins {
 // ---------------------------------------------------------------------------
 // URL del backend. Se lee de local.properties (no se sube al repositorio):
 //
-//   api.baseUrl=http://10.0.2.2:8080/api/        <- emulador de Android Studio (por defecto)
-//   api.baseUrl=http://192.168.1.50:8080/api/    <- celular real: IP de tu PC en la red WiFi
+//   api.baseUrl=http://34.205.42.134:8081/api/        <- emulador de Android Studio (por defecto)
+//   api.baseUrl=http://34.205.42.134:8081/api/    <- celular real: IP de tu PC en la red WiFi
 // ---------------------------------------------------------------------------
 val localProps = Properties().apply {
     val f = rootProject.file("local.properties")
     if (f.exists()) f.inputStream().use { load(it) }
 }
-val apiBaseUrl: String = localProps.getProperty("api.baseUrl") ?: "http://54.196.238.142:8081/api/"
+val apiBaseUrl: String = localProps.getProperty("api.baseUrl") ?: "http://34.205.42.134:8081/api/"
 
 // ---------------------------------------------------------------------------
 // Firma del APK release. Se lee de keystore.properties (ver keystore.properties.example).
